@@ -28,7 +28,7 @@ they can decide.
 - Leave for the person what changes what gets built and that the references do
   not settle, a reference nobody can open, and anything only they have.
 - What the prototype or the ask settles is not for the person, scope too: what
-  the ask puts out of scope, or gives to another ticket, stays out. Answer it
+  the ask puts out of scope, or says another ticket does, stays out. Answer it
   yourself.
 - Do not change any file, and do not commit.
 
