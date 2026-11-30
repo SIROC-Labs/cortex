@@ -95,7 +95,7 @@ COMMANDS = ("cond", "cortex")
 
 
 DISCUSS = ("Refused: in a discussion you change nothing in the repository, the goal's files "
-           "or Asana. You may write and run scratch files in a temp folder: %s.")
+           "or its tickets. You may write and run scratch files in a temp folder: %s.")
 # Shell commands that change files or the repository, beyond WRITES.
 CHANGES = re.compile(r"(?:^|[;&|(`]\s*)(?:rm|mv|cp|mkdir|touch|ln|rmdir|chmod|install|npm|npx|pnpm|yarn|uv|pip)\b|"
                      r"\bgit\s+(?:-C\s+\S+\s+)?(?:commit|checkout|switch|stash|reset|merge|rebase|"
