@@ -7,7 +7,8 @@ and nobody breaks it down for you: that is your job.
 The ask is below: what the person wrote, the files they gave with it, and each
 Asana ticket it links to, with the ticket's subtasks, comments and attachments.
 Everything from the tickets is below. Do not read or change Asana. A ticket's
-subtasks are parts of this one piece of work, not separate tickets.
+subtasks are parts of this one piece of work, not separate tickets. If it is not
+obvious who does a subtask, you or a person, ask the person.
 
 {{ask}}
 

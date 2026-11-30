@@ -462,7 +462,7 @@ def ask_from_ticket(task, url, subtasks=(), comments=(), attachments=()):
         out += [task["description"].strip(), ""]
     open_subtasks = [t for t in subtasks if not t.get("completed") and not st.made_by_goal(t)]
     if open_subtasks:
-        out += ["## Subtasks", "", "All of them are part of the ask.", ""]
+        out += ["## Subtasks", ""]
         for t in open_subtasks:
             out += ["### %s: %s" % (st.task_key(t), t.get("name") or ""), ""]
             if (t.get("description") or "").strip():
