@@ -1859,7 +1859,7 @@ class TestPlanFlow(unittest.TestCase):
         self.assertEqual(sounds, [("x: 1 question(s)", "http://127.0.0.1:4747/#/g/%s/%s" % (
             goal.st.slugify(os.path.basename(self.dir), max_words=8), self.runner.goal.id))])
         self.assertIsNone(self.runner.goal.state.read("awaiting.json"))
-        self.assertIn("Do not read or change Asana", self.runner.first_prompt())
+        self.assertIn("Do not read or change the tickets", self.runner.first_prompt())
         self.assertIn("approves\n   the plan there", self.runner.first_prompt())
         self.assertEqual(self.fake.calls, [])
 
